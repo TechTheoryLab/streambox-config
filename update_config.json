@@ -1,0 +1,9 @@
+{
+  "latestVersionCode": 60005,
+  "latestVersionName": "6.3.1",
+  "mandatory": false,
+  "changelog": "• Connected live to TechTheoryLab/streambox-config GitHub repo\n• Remote ad_config.json & GitHub Releases auto-update active\n• StreamBox Mobile & TV unified release (only 2 APKs)\n• Watch 5 Ads = 24 Hours Ad-Free Pass + sponsor event tracking hook",
+  "releasePageUrl": "https://github.com/TechTheoryLab/streambox-config/releases/latest",
+  "mobileApkUrl": "https://github.com/TechTheoryLab/streambox-config/releases/download/v6.3.1/StreamBox_Mobile_Edition.apk",
+  "tvApkUrl": "https://github.com/TechTheoryLab/streambox-config/releases/download/v6.3.1/StreamBox_TV_Edition.apk"
+}
