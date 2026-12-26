@@ -1,0 +1,9 @@
+{
+  "adsEnabled": true,
+  "trackingUrl": "",
+  "requiredAdsForPass": 5,
+  "adFreeHours": 24,
+  "preRollCooldownMinutes": 10,
+  "midRollIntervalMinutes": 20,
+  "campaigns": []
+}
