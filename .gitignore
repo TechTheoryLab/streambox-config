@@ -1,0 +1,11 @@
+*.apk
+*.aab
+*.keystore
+*.jks
+*.idsig
+.env
+.env.*
+node_modules/
+.wrangler/
+.DS_Store
+Thumbs.db
